@@ -33,9 +33,8 @@ This portal provides staff of Hadiya Gift Shop with following functionalities:
 
 > * Customer
 > * Cart
-> * Catalogue
 > * Wishlist
 > * Order
 > * Invoice
-> * Inventory
+> * Product
 > * Staff
