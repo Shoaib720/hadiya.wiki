@@ -28,3 +28,14 @@ This portal provides staff of Hadiya Gift Shop with following functionalities:
 > * Manage customer orders
 > * Manage shop inventory
 > * Generate invoices
+
+# Entities
+
+> * Customer
+> * Cart
+> * Catalogue
+> * Wishlist
+> * Order
+> * Invoice
+> * Inventory
+> * Staff
